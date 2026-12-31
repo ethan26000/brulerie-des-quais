@@ -1,0 +1,4 @@
+apercu-*.png
+.upload/
+.DS_Store
+node_modules/
